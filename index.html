@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DocTime – Find Your Doctor</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!--favicon-->
+  <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Welcome Alert -->
+<div class="d-flex justify-content-center ">
+  <div id="welcomeAlert" class="alert alert-pink text-center d-none w-auto">
+    👋 Hi 
+    <span id="userName"></span>!
+    <br>Great to see you again. Let’s keep your health on track—book your appointment now!
+  </div>
+</div>
+
+  <!-- ===== Modern Navbar ===== -->
+  <nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/logo1.png" alt="DocTime Logo" class="logo me-2">
+        <span class="brand-text"></span>
+      </a>
+
+      <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="doctor.html">Find Doctors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="appointment.html">Book Appointment</a>
+          </li>
+          
+          <!-- Hidden Profile link (shows after login) -->
+          <li class="nav-item d-none" id="profileLink">
+            <a class="nav-link fw-semibold text-primary" href="profile.html">
+              <i class="fa-solid fa-user-circle me-1"></i> Profile
+            </a>
+          </li>
+        
+          
+        
+          <!-- Default Login link (hidden after login) -->
+          <li class="nav-item">
+            <a class="nav-link" href="login.html">Login</a>
+          </li>
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero d-flex align-items-center justify-content-center text-center">
+    <div class="hero-content" data-aos="fade-up">
+      <h1 class="display-4 fw-bold">
+        Find Your <span class="gradient-text">Trusted Doctor</span><br> Anytime, Anywhere.
+      </h1>
+      <p class="lead mt-3">Book appointments easily and get professional healthcare guidance with DocTime.</p>
+
+      <form class="search-form mt-4 position-relative" onsubmit="goToDoctorPage(event)">
+        <div class="d-flex justify-content-center align-items-center gap-2 search-bar">
+          <div class="position-relative" style="width: 300px;">
+            <input type="text" id="searchInput" class="form-control"  placeholder="Search doctor or specialty..." required>
+            <!-- Autocomplete results -->
+            <div id="autocompleteResults" class="autocomplete-results"></div>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-solid fa-magnifying-glass me-1"></i> Search
+          </button>
+        </div>
+      </form>
+      
+      
+      
+    </div>
+  </section>
+
+  <!-- Specialties Section -->
+  <section class="specialties py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-4 heading-main">Our Specialties</h2>
+      <div class="row g-4">
+        <!-- Cards (keep the same as your original) -->
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=cardiology" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-heart-pulse fa-2x mb-3"></i>
+              <h5>Cardiology</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=neurology" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-brain fa-2x mb-3"></i>
+              <h5>Neurology</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=dentistry" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-tooth fa-2x mb-3"></i>
+              <h5>Dentistry</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=orthopedics" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-bone fa-2x mb-3"></i>
+              <h5>Orthopedics</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=urology" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-droplet fa-2x mb-3"></i>
+              <h5>Urology</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=pediatrics" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-baby fa-2x mb-3"></i>
+              <h5>Pediatrics</h5>
+            </div>
+          </a>
+        </div>
+        <div class="col-md-3 col-6">
+          <a href="doctor.html?specialty=gynecology" class="text-decoration-none">
+            <div class="card specialty-card">
+              <i class="fa-solid fa-female fa-2x mb-3"></i>
+              <h5>Gynecology</h5>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-3 col-6">
+          <a href="doctor.html" class="text-decoration-none">
+            <div class="card specialty-card see-more-card">
+              <i class="fa-solid fa-ellipsis fa-2x mb-3"></i>
+              <h5>See More</h5>
+            </div>
+          </a>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section class="about-us py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5">About Us</h2>
+      <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+          <h3 class="fw-semibold mb-3">Your Health, Our Priority</h3>
+          <p class="text-muted">
+            At <strong>DocTime</strong>, we connect patients with trusted doctors anytime, anywhere. 
+            Our mission is to simplify healthcare access and ensure you receive the best medical advice 
+            through an easy-to-use online platform. We care deeply about your wellbeing and comfort.
+          </p>
+          <ul class="list-unstyled text-muted">
+            <li><i class="fa-solid fa-check text-primary me-2"></i> 24/7 Online Appointments</li>
+            <li><i class="fa-solid fa-check text-primary me-2"></i> Verified Doctors</li>
+            <li><i class="fa-solid fa-check text-primary me-2"></i> Trusted by Thousands</li>
+          </ul>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="img/about1.jpeg" alt="Doctors Team" class="img-fluid rounded-4 shadow about-img">
+        </div>
+      </div>
+
+      <div class="row align-items-center flex-md-row-reverse">
+        <div class="col-md-6">
+          <h3 class="fw-semibold mb-3">Why Choose DocTime?</h3>
+          <p class="text-muted">
+            Our platform is designed to make healthcare easy and accessible. Whether you need 
+            a specialist consultation or regular check-ups, DocTime offers an efficient, 
+            secure, and friendly experience for everyone.
+          </p>
+          <div class="d-flex gap-3 mt-4 flex-wrap">
+            <div class="text-center">
+              <i class="fa-solid fa-user-md fa-2x text-primary"></i>
+              <h6 class="mt-2">Expert Doctors</h6>
+            </div>
+            <div class="text-center">
+              <i class="fa-solid fa-laptop-medical fa-2x text-primary"></i>
+              <h6 class="mt-2">Online Consultation</h6>
+            </div>
+            <div class="text-center">
+              <i class="fa-solid fa-heart fa-2x text-primary"></i>
+              <h6 class="mt-2">Patient Care</h6>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 text-center">
+          <img src="img/doctors.jpeg" alt="Online Consultation" class="img-fluid rounded-4 shadow about-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (keep same) -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-card about">
+        <h2>DocTime</h2>
+        <p>Your one-stop platform to find trusted doctors and book appointments easily. We care for your health!</p>
+      </div>
+      <div class="footer-card links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="doctor.html">Doctors</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+        </ul>
+      </div>
+      <div class="footer-card contact">
+        <h3>Contact Us</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Kabul, Afghanistan</p>
+        <p><i class="fas fa-phone"></i> +93 000 000 000</p>
+        <p><i class="fas fa-envelope"></i> info@doctime.com</p>
+      </div>
+      <div class="footer-card newsletter">
+        <h3>Subscribe</h3>
+        <p>Get updates on new doctors and health tips</p>
+        <form>
+          <input type="email" placeholder="Your email address">
+          <button type="submit">Subscribe</button>
+        </form>
+        <div class="social-icons">
+          <a href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://twitter.com"><i class="fab fa-twitter"></i></a>
+          <a href="https://www.instagram.com"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 DocTime. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="js/main.js"></script>
+
+
+</body>
+</html>

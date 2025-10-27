@@ -1,0 +1,105 @@
+[
+  
+    {
+      "id": 1,
+      "name": "Dr. Ahmad Obaid Mujadidi",
+      "specialty": "Neurology",
+      "experience": "18 years",
+      "education": "MD – Nangarhar University (1996–2003); MS Neurosurgery – UHS Lahore (2008–2013)",
+      "image": "img/dr-obaid.jpg",
+      "timing": "09:00 AM, 11:00 AM, 02:00 PM, 04:00 PM",
+      "description": "Consultant Neurosurgeon with 18 years of experience in leading hospitals across Afghanistan and Pakistan. Former Head of Neurosurgery at Afghan German and Al Hayat Hospitals.",
+      "fees": 400,
+      "reviews": [
+        { "patient": "Ahmad", "date": "2025-09-15", "comment": "Excellent doctor, very professional and caring." },
+        { "patient": "Mustafa", "date": "2025-09-20", "comment": "Highly recommended! Very knowledgeable." }
+      ]
+    }
+
+,
+  
+  {
+    "id": 2,
+    "name": "Dr. Faiz Muhammad Qarshi",
+    "specialty": "Pediatrics",
+    "experience": "6 years",
+    "education": "MBBS – Khyber Medical University (2012–2017); MD Pediatrics – Sheikh Zayed Medical College & Hospital, Rahim Yar Khan (2019–2023)",
+    "image": "img/dr-faiz.jpg",
+    "timing": "10:00 AM, 01:00 PM, 03:00 PM",
+    "description": "Consultant Pediatrician with experience in neonatology and child healthcare, currently practicing at Irfan General Hospital, Peshawar.",
+    "fees": 400,
+    "reviews": [
+      { "patient": "Ayesha", "date": "2025-09-16", "comment": "Very caring and professional doctor." },
+      { "patient": "Bilal", "date": "2025-09-22", "comment": "Excellent with children, highly recommended." }
+    ]
+  }
+  ,
+  {
+    "id": 3,
+    "name": "Dr. Mahboobullah Shafiq",
+    "specialty": "Internal Medicine",
+    "experience": "10+ years",
+    "education": "MD – Kabul Medical University; Diploma in Pulmonology – Nan Fang Hospital, China; Fellowship in Critical Care & Pulmonology – Ankara Ataturk Hospital, Turkey",
+    "image": "img/dr-mahboob.jpg",
+    "timing": "03:00 PM - 07:00 PM",
+    "description": "Consultant Physician specialized in internal medicine and pulmonology with experience in critical care and respiratory diseases.",
+    "fees": 300,
+    "reviews": [
+      { "patient": "Zia", "date": "2025-09-18", "comment": "Highly professional and thorough doctor." },
+      { "patient": "Laila", "date": "2025-09-21", "comment": "Excellent care and attention to patients." }
+    ]
+  }
+  ,
+  {
+    "id": 4,
+    "name": "Dr. Abdul Hai Elahi",
+    "specialty": "Orthopedic ",
+    "experience": "12 years",
+    "education": "MBBS – Kabul Medical University;",
+    "image": "img/dr-elahi.jpg",
+    "timing": "08:00 AM - 04:00 PM",
+    "description": "Consultant Orthopedic Surgeon with expertise in joint replacement, fracture management, and sports injuries. Known for compassionate patient care and modern surgical techniques.",
+    "fees": 350,
+    "reviews": [
+      { "patient": "Omar", "date": "2025-09-19", "comment": "Excellent orthopedic care, very professional." },
+      { "patient": "Nadia", "date": "2025-09-23", "comment": "Highly recommended for bone and joint treatment." }
+    ]
+  }
+  ,
+  {
+    "id": 5,
+    "name": "Dr. Salahuddin Siraj",
+    "specialty": "Orthopedic",
+    "experience": "Junior Doctor",
+    "education": "MBBS – Kabul Medical University",
+    "image": "img/unknown.jpeg",
+    "timing": "09:00 AM - 02:00 PM",
+    "description": "Junior Orthopedic Doctor working at French-Afghan Hospital, Kabul. Assists in orthopedic procedures and patient care under supervision.",
+    "email":"Salauddin.Saraj@fmic.org.af",
+    "fees": 500,
+    "reviews": [
+      { "patient": "Hamid", "date": "2025-09-20", "comment": "Helpful and attentive junior doctor." },
+      { "patient": "Sara", "date": "2025-09-22", "comment": "Good support and care under guidance." }
+    ]
+  }
+
+  ,
+
+  {
+    "id": 6,
+    "name": "Dr. Maryam Naseri",
+    "specialty": "Gynecologist",
+    "experience": "10+ years",
+    "education": "MBBS – University in Pakistan",
+    "image": "img/unknown.jpeg",
+    "timing": "09:00 AM - 03:00 PM",
+    "description": "Experienced Gynecologist currently practicing at Ariana Medical Complex. Skilled in women’s health, prenatal care, and surgical gynecology.",
+    "fees": 600,
+    "reviews": [
+      { "patient": "Zahra", "date": "2025-09-21", "comment": "Very professional and caring gynecologist." },
+      { "patient": "Amina", "date": "2025-09-23", "comment": "Excellent care and expertise in women’s health." }
+    ]
+  }
+  
+  
+]
